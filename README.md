@@ -10,12 +10,6 @@ TapBlast is a fast-paced interactive game where players tap to blast targets and
 
 ---
 
-## 📸 Preview
-
-![TapBlast Screenshot](./assets/screenshot.png)
-
----
-
 ## 🎯 Mechanics / Rules
 
 * 🎯 Tap to shoot targets and score points
