@@ -1,17 +1,69 @@
-# tapblast_app
+# 🎮 TapBlast Game
 
-A new Flutter project.
+TapBlast is a fast-paced interactive game where players tap to blast targets and score points. The game starts instantly — no login required.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Play Online
 
-A few resources to get you started if this is your first Flutter project:
+👉 https://tapblast-game.netlify.app/
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📸 Preview
+
+![TapBlast Screenshot](./assets/screenshot.png)
+
+---
+
+## 🎯 Mechanics / Rules
+
+* 🎯 Tap to shoot targets and score points
+* ⚡ Faster reactions = higher score
+* 🎮 Continuous gameplay with increasing difficulty
+* 🧠 Focus and accuracy improve performance
+
+---
+
+## 🎮 Controls
+
+* 🖱️ Left Click / Tap → Shoot
+* 🎯 Move cursor → Aim
+
+---
+
+## 🛠️ Tech Stack
+
+* Flutter
+* Dart
+
+---
+
+## 📦 Installation (Run Locally)
+
+```bash
+git clone https://github.com/Gurudinesh2723/tapblast.git
+cd tapblast
+flutter pub get
+flutter run
+```
+
+---
+
+## 🌐 Play Options
+
+* Web: https://tapblast-game.netlify.app/
+
+---
+
+## 👨‍💻 Author
+
+Dinesh Reddy
+
+* GitHub: https://github.com/Gurudinesh2723
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
